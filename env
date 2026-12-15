@@ -15,7 +15,7 @@ RATE_LIMIT_WINDOW_MS=60000
 RATE_LIMIT_MAX=60
 
 # TMDB — used by src/scrapers/tmdb.ts for /api/tmdb/episode-thumb
-TMDB_API_KEY=
+TMDB_API_KEY=60a83a97d44719d15dddb9bbbbdd11db
 
 # Anikoto — official primary domain (override with another verified mirror if needed)
 ANIKOTO_BASE_URL=https://anikototv.to
