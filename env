@@ -18,6 +18,6 @@ RATE_LIMIT_MAX=60
 TMDB_API_KEY=60a83a97d44719d15dddb9bbbbdd11db
 
 # Anikoto — official primary domain (override with another verified mirror if needed)
-ANIKOTO_BASE_URL=https://anikototv.to
+ANIKOTO_BASE_URL=https://anikototv.bz
 
 # Optional provider base URLs (override when upstream domains change)
